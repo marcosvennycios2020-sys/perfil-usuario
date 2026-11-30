@@ -4,7 +4,7 @@
 ===================================== */
 
 function iniciarPagina() {
-
+//indetificacao dos elementos 
     const formPerfil = document.getElementById("formPerfil");
 
     const campoNome = document.getElementById("nome");
@@ -22,7 +22,7 @@ function iniciarPagina() {
     /* CARREGAR DADOS */
 
     let perfil;
-
+//armaz de dados salvo no navegador
     try {
         perfil = JSON.parse(localStorage.getItem("medtimePerfil"));
     } catch (erro) {
@@ -39,7 +39,7 @@ function iniciarPagina() {
 
         localStorage.setItem("medtimePerfil", JSON.stringify(perfil));
     }
-
+//carregamentos de infor nos campos 
     if (campoNome) campoNome.value = perfil.nome || "";
     if (campoEmail) campoEmail.value = perfil.email || "";
     if (campoLocalizacao) campoLocalizacao.value = perfil.cidade || "";

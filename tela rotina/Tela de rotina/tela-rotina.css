@@ -1,0 +1,1156 @@
+
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    background: #ffffff;
+    min-height: 100vh;
+}
+
+/* =====================================
+   PÁGINA PRINCIPAL
+===================================== */
+
+.pagina {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: stretch;
+    background: #ffffff;
+}
+
+/* =====================================
+   MENU LATERAL
+===================================== */
+
+.menu-lateral {
+    width: 165px;
+    min-width: 165px;
+    min-height: 100vh;
+    padding: 14px 12px;
+    background: #ffffff;
+    border-right: 1px solid #f1f3f3;
+    flex-shrink: 0;
+}
+
+.logo {
+    width: 100%;
+    height: 94px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.logo img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.navegacao {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.item-menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 29px;
+    padding: 5px 7px;
+    border-radius: 18px;
+    text-decoration: none;
+    color: #222222;
+    font-size: 13px;
+    white-space: nowrap;
+    transition: background 0.2s, color 0.2s;
+}
+
+.item-menu:hover {
+    background: #e8f8f5;
+    color: #08ad9d;
+}
+
+.icone {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.item-menu.ativo {
+    width: 100%;
+    color: #ffffff;
+    background: #12b9a9;
+    padding-left: 10px;
+}
+
+/* =====================================
+   CONTEÚDO PRINCIPAL
+===================================== */
+
+.conteudo {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh;
+    padding: 18px 25px 25px 20px;
+    background: #ffffff;
+}
+
+/* =====================================
+   CABEÇALHO SUPERIOR
+===================================== */
+
+.cabecalho {
+    position: absolute;
+    top: 18px;
+    right: 25px;
+    min-height: 36px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    z-index: 5;
+}
+
+.usuario-topo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.botao-notificacao {
+    width: 34px;
+    height: 34px;
+    border: 1px solid #1684ef;
+    border-radius: 50%;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.botao-notificacao img {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+}
+
+.icone-usuario {
+    width: 29px;
+    height: 29px;
+    object-fit: contain;
+}
+
+.nome-topo {
+    font-size: 15px;
+    color: #111111;
+    margin-left: 2px;
+}
+
+/* =====================================
+   ÁREA DA ROTINA
+===================================== */
+
+.area-rotina {
+    width: 100%;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.titulo-rotina {
+    margin-bottom: 7px;
+}
+
+.etiqueta {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 111px;
+    height: 21px;
+    padding: 2px 20px;
+    border-radius: 20px;
+    color: #ffffff;
+    background: #12b9a9;
+    font-size: 14px;
+}
+
+.titulo-rotina p {
+    margin-top: 5px;
+    font-size: 11px;
+    color: #222222;
+}
+
+/* =====================================
+   DATA
+===================================== */
+
+.data-area {
+    min-height: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 0 3px 0 0;
+    position: relative;
+}
+
+.data-informacao {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.icone-data {
+    width: 21px;
+    height: 21px;
+    object-fit: contain;
+}
+
+.date-text {
+    font-size: 14px;
+    color: #222222;
+    text-transform: lowercase;
+}
+
+.date-actions {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.date-actions button {
+    width: 25px;
+    height: 25px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.date-actions button img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.seta-data {
+    width: 9px;
+    height: 9px;
+    border-right: 2px solid #111111;
+    border-bottom: 2px solid #111111;
+    transform: rotate(45deg);
+    margin: -5px 4px 0 0;
+}
+
+#datePicker {
+    position: absolute;
+    right: 0;
+    top: 31px;
+    z-index: 10;
+    display: none;
+    padding: 7px;
+    border: 1px solid #dce8f2;
+    border-radius: 7px;
+    background: #ffffff;
+}
+
+/* =====================================
+   TABELA DOS MEDICAMENTOS
+===================================== */
+
+.routine-section {
+    width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+}
+
+.routine-table {
+    width: 100%;
+    min-width: 690px;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+/* DISTRIBUIÇÃO DAS COLUNAS */
+
+.table-header,
+.routine-row {
+    display: grid;
+
+    grid-template-columns:
+        1.45fr
+        0.90fr
+        0.95fr
+        0.95fr
+        1.35fr
+        0.48fr;
+
+    align-items: center;
+    column-gap: 10px;
+    width: 100%;
+}
+
+/* =====================================
+   CABEÇALHO DA TABELA
+===================================== */
+
+.table-header {
+    min-height: 31px;
+    padding: 7px 8px;
+    border-radius: 9px;
+    background: #f1f1f1;
+    color: #666666;
+    font-size: 10px;
+    font-weight: 400;
+}
+
+/* =====================================
+   LINHAS DOS MEDICAMENTOS
+===================================== */
+
+.routine-row {
+    min-height: 63px;
+    padding: 8px;
+    border-bottom: 10px solid #f3f3f3;
+    background: #ffffff;
+}
+
+.routine-row:last-child {
+    border-bottom: none;
+}
+
+/* =====================================
+   INFORMAÇÕES DOS MEDICAMENTOS
+===================================== */
+
+.item-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.medicine-icon {
+    width: 33px;
+    height: 33px;
+    min-width: 33px;
+    object-fit: contain;
+}
+
+.medicine-details {
+    min-width: 0;
+}
+
+.medicine-details strong {
+    display: block;
+    color: #555555;
+    font-size: 10px;
+    line-height: 1.35;
+    font-weight: 400;
+}
+
+.medicine-details small {
+    display: block;
+    margin-top: 2px;
+    color: #666666;
+    font-size: 10px;
+}
+
+/* =====================================
+   FREQUÊNCIA E PRÓXIMA DOSE
+===================================== */
+
+.frequency,
+.next-dose {
+    color: #666666;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+/* =====================================
+   TIPO DE ALERTA
+===================================== */
+
+.alert-type {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #777777;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.alert-symbol {
+    color: #16b8c7;
+    font-size: 15px;
+    line-height: 1;
+}
+
+/* =====================================
+   BOTÕES DE STATUS
+===================================== */
+
+.status-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    white-space: nowrap;
+}
+
+.status-actions button {
+    min-height: 19px;
+    padding: 3px 5px;
+    border-radius: 4px;
+    background: #ffffff;
+    font-family: inherit;
+    font-size: 8px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.2s;
+}
+
+.taken-button {
+    border: 1px solid #08aaa5;
+    color: #079b91;
+}
+
+.not-taken-button {
+    border: 1px solid #b9b9b9;
+    color: #888888;
+}
+
+.taken-button:hover,
+.taken-button.selected {
+    background: #08aaa5;
+    color: #ffffff;
+}
+
+.not-taken-button:hover,
+.not-taken-button.selected {
+    background: #89939d;
+    color: #ffffff;
+}
+
+/* =====================================
+   AÇÕES
+===================================== */
+
+.row-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.row-actions button {
+    width: 22px;
+    height: 27px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 19px;
+    line-height: 1;
+    border-radius: 4px;
+}
+
+.delete-button {
+    color: #087f83;
+    background: #f0f4f4 !important;
+}
+
+.more-button {
+    color: #087f9d;
+}
+
+.row-actions button:hover {
+    background: #e5f7f5 !important;
+}
+
+/* =====================================
+   ACESSIBILIDADE
+===================================== */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 2px solid #08b9c5;
+    outline-offset: 2px;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* =====================================
+   TELAS GRANDES
+===================================== */
+
+@media (min-width: 1100px) {
+
+    .table-header {
+        font-size: 11px;
+    }
+
+    .medicine-details strong,
+    .medicine-details small,
+    .frequency,
+    .next-dose,
+    .alert-type {
+        font-size: 11px;
+    }
+
+    .status-actions button {
+        font-size: 9px;
+        padding: 4px 6px;
+    }
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .routine-section {
+        overflow-x: auto;
+    }
+
+    .routine-table {
+        min-width: 850px;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .pagina {
+        flex-direction: column;
+    }
+
+    .menu-lateral {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+        padding: 8px 10px;
+    }
+
+    .logo {
+        height: 58px;
+        margin-bottom: 7px;
+    }
+
+    .logo img {
+        width: 62px;
+        height: 62px;
+    }
+
+    .navegacao {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .item-menu {
+        font-size: 11px;
+        padding: 5px 7px;
+    }
+
+    .icone {
+        width: 15px;
+        height: 15px;
+    }
+
+    .conteudo {
+        padding: 65px 12px 20px;
+    }
+
+    .cabecalho {
+        top: 12px;
+        right: 12px;
+    }
+
+    .nome-topo {
+        font-size: 13px;
+    }
+
+    .date-text {
+        font-size: 12px;
+    }
+
+    .routine-table {
+        min-width: 850px;
+    }
+}
+
+/* =========================================
+   AJUSTE FINAL - TABELA OCUPANDO A TELA
+========================================= */
+
+.menu-lateral {
+    width: 165px;
+    min-width: 165px;
+    flex-shrink: 0;
+}
+
+.conteudo {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    padding: 18px 25px 25px 20px;
+}
+
+.area-rotina,
+.routine-section,
+.routine-table {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+}
+
+.routine-section {
+    overflow-x: auto;
+}
+
+.routine-table {
+    overflow: visible;
+}
+
+/* Mesma distribuição para o cabeçalho e as linhas */
+.table-header,
+.routine-row {
+    display: grid;
+    width: 100%;
+    grid-template-columns:
+        minmax(210px, 1.7fr)
+        minmax(120px, 1fr)
+        minmax(135px, 1.1fr)
+        minmax(130px, 1fr)
+        minmax(210px, 1.5fr)
+        minmax(75px, 0.5fr);
+    column-gap: 14px;
+    align-items: center;
+}
+
+.table-header {
+    min-height: 40px;
+    padding: 9px 12px;
+    font-size: 12px;
+}
+
+.routine-row {
+    min-height: 75px;
+    padding: 10px 12px;
+    border-bottom: 10px solid #f3f3f3;
+}
+
+/* Informações dos medicamentos */
+.item-info {
+    gap: 12px;
+}
+
+.medicine-icon {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+}
+
+.medicine-details strong {
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.medicine-details small {
+    font-size: 11px;
+}
+
+/* Frequência e próxima dose */
+.frequency,
+.next-dose {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Alerta */
+.alert-type {
+    font-size: 12px;
+    gap: 7px;
+}
+
+/* Botões de status */
+.status-actions {
+    justify-content: flex-start;
+    gap: 8px;
+}
+
+.status-actions button {
+    min-height: 25px;
+    padding: 5px 8px;
+    font-size: 10px;
+}
+
+/* Ações */
+.row-actions {
+    justify-content: center;
+    gap: 8px;
+}
+
+.row-actions button {
+    width: 25px;
+    height: 29px;
+}
+
+/* Evita que textos estourem as colunas */
+.table-header > *,
+.routine-row > * {
+    min-width: 0;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .routine-table {
+        min-width: 900px;
+    }
+}
+
+@media (max-width: 700px) {
+    .pagina {
+        flex-direction: column;
+    }
+
+    .menu-lateral {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+    }
+
+    .conteudo {
+        width: 100%;
+        padding: 65px 12px 20px;
+    }
+
+    .routine-table {
+        min-width: 900px;
+    }
+}
+
+/* =====================================
+   PREENCHER A ALTURA DA TELA
+===================================== */
+
+.routine-section {
+    width: 100%;
+    height: calc(100vh - 230px);
+    min-height: 430px;
+    overflow: visible;
+}
+
+.routine-table {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.table-header {
+    flex-shrink: 0;
+    min-height: 42px;
+}
+
+.routine-list {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.routine-row {
+    flex: 1;
+    min-height: 85px;
+    padding: 12px;
+    border-bottom: 10px solid #f3f3f3;
+}
+
+.routine-row:last-child {
+    border-bottom: none;
+}
+
+@media (max-width: 700px) {
+    .routine-section {
+        height: auto;
+        min-height: 0;
+    }
+
+    .routine-table {
+        height: auto;
+    }
+
+    .routine-row {
+        min-height: 85px;
+        flex: none;
+    }
+}
+
+/* =====================================
+   AJUSTE DO MENU LATERAL
+===================================== */
+
+.menu-lateral {
+    width: 190px;
+    min-width: 190px;
+    min-height: 100vh;
+    padding: 20px 14px;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border-right: 1px solid #edf1f1;
+}
+
+.logo {
+    width: 100%;
+    height: 105px;
+    margin-bottom: 25px;
+}
+
+.logo img {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+}
+
+.navegacao {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.item-menu {
+    width: 100%;
+    min-height: 42px;
+    padding: 9px 11px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #333333;
+    transition: all 0.2s ease;
+}
+
+.icone {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+.item-menu:hover {
+    background: #e8f8f5;
+    color: #08ad9d;
+}
+
+.item-menu.ativo {
+    width: 100%;
+    padding-left: 11px;
+    background: #12b9a9;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(18, 185, 169, 0.25);
+}
+
+@media (max-width: 700px) {
+    .menu-lateral {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+        padding: 8px 10px;
+    }
+}
+.delete-button img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+/* Aproximar os ícones de ações da esquerda */
+.row-actions {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 5px;
+    transform: translateX(-12px);
+}
+/* AUMENTAR SOMENTE O SINO */
+
+.botao-notificacao {
+    width: 50px;
+    height: 50px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.botao-notificacao img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+/* Manter o perfil no tamanho original */
+.icone-usuario {
+    width: 29px;
+    height: 29px;
+}
+/* MENU LATERAL - ITEM SELECIONADO */
+
+.item-menu {
+    transition: all 0.25s ease;
+}
+
+.item-menu.ativo {
+    background: #12b9a9;
+    color: #ffffff;
+    box-shadow: 0 4px 14px rgba(18, 185, 169, 0.40);
+}
+
+/* Efeito ao passar o mouse */
+.item-menu:hover {
+    background: #e5f8f4;
+    color: #08ad9d;
+    box-shadow: 0 3px 12px rgba(18, 185, 169, 0.25);
+}
+
+/* Item selecionado mantém a sombra verde */
+.item-menu.ativo:hover {
+    background: #12b9a9;
+    color: #ffffff;
+    box-shadow: 0 4px 14px rgba(18, 185, 169, 0.40);
+}
+/* SEPARAÇÃO ENTRE MEDICAMENTOS */
+
+.routine-row {
+    border-bottom: 24px solid #f1f1f1 !important;
+}
+
+.routine-row:last-child {
+    border-bottom: none !important;
+}
+
+/* =========================================
+   MENU LATERAL - PADRÃO DA TELA DE PERFIL
+========================================= */
+
+/* Estrutura do menu */
+.menu-lateral {
+    width: 195px;
+    min-width: 195px;
+    min-height: 100vh;
+    padding: 20px 14px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    background: #ffffff;
+    border-right: 1px solid #edf1f1;
+}
+
+/* Logo */
+.logo {
+    width: 100%;
+    height: 105px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.logo img {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+}
+
+/* Navegação */
+.navegacao {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Itens do menu */
+.item-menu {
+    width: 100%;
+    min-height: 42px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #333333;
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+    background: transparent !important;
+    box-shadow: none !important;
+    transition: all 0.25s ease;
+}
+
+/* Ícones */
+.icone {
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+/* Cápsula dos nomes */
+.item-menu span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 38px;
+    padding: 9px 13px;
+    border-radius: 18px;
+    color: #333333;
+    background: transparent;
+    transition: all 0.25s ease;
+}
+
+/* Efeito ao passar o mouse */
+.item-menu:hover {
+    background: transparent !important;
+    color: #333333;
+    box-shadow: none !important;
+}
+
+.item-menu:hover span {
+    background: #e5f8f4;
+    color: #08ad9d;
+}
+
+/* Nome da página selecionada */
+.item-menu.ativo {
+    background: transparent !important;
+    color: #333333;
+    box-shadow: none !important;
+}
+
+.item-menu.ativo span {
+    background: #12b9a9;
+    color: #ffffff;
+}
+
+/* Manter o verde no item selecionado */
+.item-menu.ativo:hover {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.item-menu.ativo:hover span {
+    background: #12b9a9;
+    color: #ffffff;
+}
+
+/* Responsividade */
+@media (max-width: 700px) {
+
+    .menu-lateral {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+        padding: 8px 10px;
+    }
+
+    .logo {
+        height: 58px;
+        margin-bottom: 7px;
+    }
+
+    .logo img {
+        width: 62px;
+        height: 62px;
+    }
+
+    .navegacao {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .item-menu {
+        width: auto;
+        min-height: 35px;
+        padding: 0;
+        gap: 6px;
+        font-size: 11px;
+    }
+
+    .item-menu span {
+        min-height: 32px;
+        padding: 6px 9px;
+    }
+
+    .icone {
+        width: 15px;
+        height: 15px;
+    }
+}
+/* =========================================
+   IMAGENS DAS EMBALAGENS DOS MEDICAMENTOS
+========================================= */
+
+.medicine-icon {
+    width: 48px;
+    height: 62px;
+    min-width: 48px;
+    object-fit: contain;
+    display: block;
+    border-radius: 3px;
+}
+
+/* Alinhamento das imagens e nomes */
+
+.item-info {
+    gap: 12px;
+    align-items: center;
+}
+
+/* Ajuste para telas menores */
+
+@media (max-width: 700px) {
+
+    .medicine-icon {
+        width: 44px;
+        height: 58px;
+        min-width: 44px;
+    }
+
+}

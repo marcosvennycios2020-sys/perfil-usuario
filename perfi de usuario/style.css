@@ -734,3 +734,169 @@ body.escuro .botao-notificacao {
     transform: scale(1.15);
     color: #009f95;
 }
+
+/* =========================================
+   MENU LATERAL - PADRÃO MEDTIME
+========================================= */
+
+.menu-lateral {
+    width: 195px;
+    min-width: 195px;
+    min-height: 100%;
+    padding: 20px 14px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    background: #ffffff;
+}
+
+/* LOGOMARCA */
+
+.logo {
+    width: 100%;
+    height: 105px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.logo img {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+}
+
+/* NAVEGAÇÃO */
+
+.navegacao {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* ITENS DO MENU */
+
+.item-menu {
+    width: 100%;
+    min-height: 42px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #333333;
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+    background: transparent !important;
+    box-shadow: none !important;
+    transition: all 0.25s ease;
+}
+
+/* ÍCONES */
+
+.icone {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* CÁPSULA DOS NOMES */
+
+.item-menu span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 38px;
+    padding: 9px 13px;
+    border-radius: 18px;
+    color: #333333;
+    background: transparent;
+    transition: all 0.25s ease;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.item-menu:hover {
+    background: transparent !important;
+    color: #333333;
+    box-shadow: none !important;
+}
+
+.item-menu:hover span {
+    background: #e5f8f4;
+    color: #08ad9d;
+}
+
+/* PERFIL SELECIONADO */
+
+.item-menu.ativo {
+    background: transparent !important;
+    color: #333333;
+    box-shadow: none !important;
+}
+
+.item-menu.ativo span {
+    background: #12b9a9;
+    color: #ffffff;
+}
+
+/* MANTER O VERDE NO PERFIL SELECIONADO */
+
+.item-menu.ativo:hover {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.item-menu.ativo:hover span {
+    background: #12b9a9;
+    color: #ffffff;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 850px) {
+
+    .menu-lateral {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+        padding: 10px;
+    }
+
+    .logo {
+        height: 70px;
+        margin-bottom: 10px;
+    }
+
+    .logo img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .navegacao {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .item-menu {
+        width: auto;
+        min-height: 35px;
+        gap: 6px;
+        font-size: 12px;
+    }
+
+    .item-menu span {
+        min-height: 32px;
+        padding: 6px 9px;
+    }
+
+    .icone {
+        width: 18px;
+        height: 18px;
+    }
+}

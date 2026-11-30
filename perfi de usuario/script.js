@@ -76,3 +76,18 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 
+document.querySelectorAll(".item-menu").forEach(function(item) {
+
+    item.addEventListener("click", function() {
+
+        document.querySelectorAll(".item-menu").forEach(function(menu) {
+            menu.classList.remove("ativo");
+        });
+
+        this.classList.add("ativo");
+
+    });
+
+});
+
+

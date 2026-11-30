@@ -34,8 +34,8 @@ body {
 /* MENU LATERAL */
 
 .sidebar {
-    width: 220px;
-    min-width: 220px;
+    width: 195px;
+    min-width: 195px;
     min-height: 100vh;
     background: #ffffff;
     padding: 25px 15px;
@@ -65,6 +65,8 @@ body {
     object-fit: contain;
 }
 
+/* OPÇÕES DO MENU */
+
 .menu {
     display: flex;
     flex-direction: column;
@@ -89,20 +91,51 @@ body {
     height: 23px;
     object-fit: contain;
     flex-shrink: 0;
+    box-shadow: none;
+    filter: none;
 }
 
-.menu a:hover:not(.ativo) {
-    background: #e9f8f6;
+/* EFEITO AO PASSAR O MOUSE */
+
+.menu a:hover:not(.ativo) span {
+    color: #ffffff;
+    background: #12b8a8;
+    border: 1px solid #12b8a8;
 }
+
+.menu a span {
+    display: inline-block;
+    padding: 7px 15px;
+    border: 1px solid transparent;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+/* MENU ATIVO */
 
 .menu a.ativo {
-    background: linear-gradient(90deg, #20b99a, #00a88c);
-    color: white;
-    box-shadow: 0 4px 12px rgba(0, 184, 170, 0.35);
+    background: transparent;
+    color: #ffffff;
+    box-shadow: none;
 }
 
+.menu a.ativo span {
+    color: #ffffff;
+    background: #12b8a8;
+    border: 1px solid #12b8a8;
+    border-radius: 30px;
+    padding: 7px 15px;
+    box-shadow: none;
+}
+
+/* ÍCONE SEM EFEITO */
+
 .menu a.ativo img {
-    filter: brightness(0) invert(1);
+    filter: none;
+    opacity: 1;
+    mix-blend-mode: normal;
+    box-shadow: none;
+    background: transparent;
 }
 
 /* CONTEÚDO PRINCIPAL */

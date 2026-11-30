@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedTime - Rotina</title>
+
+    <link rel="stylesheet" href="tela-rotina.css?v=4">
+</head>
+
+<body>
+
+    <main class="pagina">
+
+        <!-- MENU LATERAL -->
+        <aside class="menu-lateral">
+
+            <div class="logo">
+                <img src="../../IMG/iconelogotipo.png" alt="Logo MedTime">
+            </div>
+
+            <nav class="navegacao">
+
+                <a href="#" class="item-menu">
+                    <img src="../../IMG/menuinicio.jpeg" class="icone" alt="">
+                    <span>Início</span>
+                </a>
+
+                <a href="#" class="item-menu">
+                    <img src="../../IMG/menucalendario.jpeg" class="icone" alt="">
+                    <span>Calendário</span>
+                </a>
+
+                <a href="#" class="item-menu ativo" aria-current="page">
+                    <img src="../../IMG/menurotina.jpeg" class="icone" alt="">
+                    <span>Rotina</span>
+                </a>
+
+                <a href="#" class="item-menu">
+                    <img src="../../IMG/menumedicamentos.jpeg" class="icone" alt="">
+                    <span>Medicamentos</span>
+                </a>
+
+                <a href="#" class="item-menu">
+                    <img src="../../IMG/menuhistorico.jpeg" class="icone" alt="">
+                    <span>Histórico</span>
+                </a>
+
+                <a href="#" class="item-menu">
+                    <img src="../../IMG/menuperfil.jpeg" class="icone" alt="">
+                    <span>Perfil</span>
+                </a>
+
+                <a href="#" class="item-menu">
+                    <img src="../../IMG/menuconfiguracao.jpeg" class="icone" alt="">
+                    <span>Configurações</span>
+                </a>
+
+            </nav>
+
+        </aside>
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <section class="conteudo">
+
+            <!-- CABEÇALHO -->
+            <header class="cabecalho">
+
+                <div class="cabecalho-vazio"></div>
+
+                <div class="usuario-topo">
+
+                    <button class="botao-notificacao"
+                        type="button"
+                        aria-label="Notificações">
+
+                        <img src="../../IMG/sinoalerta (2).png"
+                            alt="Notificações">
+
+                    </button>
+
+                    <img
+                        src="../../IMG/iconemenuperfil.png"
+                        class="icone-usuario"
+                        alt="Perfil">
+
+                    <span class="nome-topo">Xxxxxxxxxx</span>
+
+                </div>
+
+            </header>
+
+            <!-- ÁREA DA ROTINA -->
+            <section class="area-rotina">
+
+                <div class="titulo-rotina">
+
+                    <span class="etiqueta">Rotina</span>
+
+                    <p>Aqui está a sua rotina de hoje.</p>
+
+                </div>
+
+                <!-- DATA -->
+                <div class="data-area">
+
+                    <div class="data-informacao">
+
+                        <img
+                            src="../../IMG/calendario (2).png"
+                            alt=""
+                            class="icone-data">
+
+                        <span class="date-text">
+                            sábado, 31 de maio de 2026
+                        </span>
+
+                    </div>
+
+                    <div class="date-actions">
+
+                        <button
+                            id="calendarButton"
+                            type="button"
+                            aria-label="Selecionar data">
+
+                            <img src="../../IMG/calendario (2).png" alt="">
+
+                        </button>
+
+                        <span class="seta-data"></span>
+
+                        <input
+                            type="date"
+                            id="datePicker"
+                            value="2026-05-31"
+                            aria-label="Escolher data">
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- TABELA DOS MEDICAMENTOS -->
+            <section class="routine-section">
+
+                <div class="routine-table">
+
+                    <!-- CABEÇALHO DA TABELA -->
+                    <div class="table-header">
+
+                        <span>Item</span>
+                        <span>Frequência</span>
+                        <span>Próxima dose</span>
+                        <span>Tipo alerta</span>
+                        <span>Tomei hoje?</span>
+                        <span>Ações</span>
+
+                    </div>
+
+                    <div class="routine-list" id="routineList">
+
+                        <!-- MEDICAMENTO 1 -->
+                        <article class="routine-row">
+
+                            <div class="item-info">
+
+                                <img
+                                    src="../../IMG/cloridrato.png"
+                                    alt="Embalagem de cloridrato de donepezila 10 mg"
+                                    class="medicine-icon">
+
+                                <div class="medicine-details">
+
+                                    <strong>Donepezila 10mg</strong>
+                                    <small>1 comprimido</small>
+
+                                </div>
+
+                            </div>
+
+                            <span class="frequency">
+                                A cada 12 horas
+                            </span>
+
+                            <span class="next-dose">
+                                Hoje às 08:00
+                            </span>
+
+                            <span class="alert-type">
+                                <span class="alert-symbol"></span>
+                                Notificação
+                            </span>
+
+                            <div class="status-actions">
+
+                                <button type="button" class="taken-button">
+                                    ✓ Já tomei
+                                </button>
+
+                                <button type="button" class="not-taken-button">
+                                    × Não tomei
+                                </button>
+
+                            </div>
+
+                            <div class="row-actions">
+
+                                <button
+                                    type="button"
+                                    class="delete-button"
+                                    title="Excluir"
+                                    aria-label="Excluir Donepezila">
+
+                                    <img src="../../IMG/lixeirarotina.png" alt="">
+
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="more-button"
+                                    title="Mais opções"
+                                    aria-label="Mais opções da Donepezila">
+                                    ⋮
+                                </button>
+
+                            </div>
+
+                        </article>
+
+                        <!-- MEDICAMENTO 2 -->
+                        <article class="routine-row">
+
+                            <div class="item-info">
+
+                                <img
+                                    src="../../IMG/paracetamol.jpeg"
+                                    alt="Embalagem de paracetamol 500 mg"
+                                    class="medicine-icon">
+
+                                <div class="medicine-details">
+
+                                    <strong>Paracetamol 500mg</strong>
+                                    <small>1 comprimido</small>
+
+                                </div>
+
+                            </div>
+
+                            <span class="frequency">
+                                A cada 8 horas
+                            </span>
+
+                            <span class="next-dose">
+                                Hoje às 10:00
+                            </span>
+
+                            <span class="alert-type">
+                                <span class="alert-symbol"></span>
+                                Mensagem voz
+                            </span>
+
+                            <div class="status-actions">
+
+                                <button type="button" class="taken-button">
+                                    ✓ Já tomei
+                                </button>
+
+                                <button type="button" class="not-taken-button">
+                                    × Não tomei
+                                </button>
+
+                            </div>
+
+                            <div class="row-actions">
+
+                                <button
+                                    type="button"
+                                    class="delete-button"
+                                    title="Excluir"
+                                    aria-label="Excluir Paracetamol">
+
+                                    <img src="../../IMG/lixeirarotina.png" alt="">
+
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="more-button"
+                                    title="Mais opções"
+                                    aria-label="Mais opções do Paracetamol">
+                                    ⋮
+                                </button>
+
+                            </div>
+
+                        </article>
+
+                        <!-- MEDICAMENTO 3 -->
+                        <article class="routine-row">
+
+                            <div class="item-info">
+
+                                <img
+                                    src="../../IMG/ciclo21.png"
+                                    alt="Embalagem de Ciclo 21"
+                                    class="medicine-icon">
+
+                                <div class="medicine-details">
+
+                                    <strong>Anticoncepcional</strong>
+                                    <small>1 comprimido</small>
+
+                                </div>
+
+                            </div>
+
+                            <span class="frequency">
+                                A cada 24 horas
+                            </span>
+
+                            <span class="next-dose">
+                                Amanhã às 20:00
+                            </span>
+
+                            <span class="alert-type">
+                                <span class="alert-symbol"></span>
+                                Notificação
+                            </span>
+
+                            <div class="status-actions">
+
+                                <button type="button" class="taken-button">
+                                    ✓ Já tomei
+                                </button>
+
+                                <button type="button" class="not-taken-button">
+                                    × Não tomei
+                                </button>
+
+                            </div>
+
+                            <div class="row-actions">
+
+                                <button
+                                    type="button"
+                                    class="delete-button"
+                                    title="Excluir"
+                                    aria-label="Excluir Anticoncepcional">
+
+                                    <img src="../../IMG/lixeirarotina.png" alt="">
+
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="more-button"
+                                    title="Mais opções"
+                                    aria-label="Mais opções do Anticoncepcional">
+                                    ⋮
+                                </button>
+
+                            </div>
+
+                        </article>
+
+                        <!-- MEDICAMENTO 4 -->
+                        <article class="routine-row">
+
+                            <div class="item-info">
+
+                                <img
+                                    src="../../IMG/alta+D.png"
+                                    alt="Embalagem de Alta+D Cal"
+                                    class="medicine-icon">
+
+                                <div class="medicine-details">
+
+                                    <strong>Alta+D call 300mg</strong>
+                                    <small>1 comprimido</small>
+
+                                </div>
+
+                            </div>
+
+                            <span class="frequency">
+                                A cada 12 horas
+                            </span>
+
+                            <span class="next-dose">
+                                Hoje às 22:00
+                            </span>
+
+                            <span class="alert-type">
+                                <span class="alert-symbol"></span>
+                                Vibração
+                            </span>
+
+                            <div class="status-actions">
+
+                                <button type="button" class="taken-button">
+                                    ✓ Já tomei
+                                </button>
+
+                                <button type="button" class="not-taken-button">
+                                    × Não tomei
+                                </button>
+
+                            </div>
+
+                            <div class="row-actions">
+
+                                <button
+                                    type="button"
+                                    class="delete-button"
+                                    title="Excluir"
+                                    aria-label="Excluir Alta+D">
+
+                                    <img src="../../IMG/lixeirarotina.png" alt="">
+
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="more-button"
+                                    title="Mais opções"
+                                    aria-label="Mais opções do Alta+D">
+                                    ⋮
+                                </button>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="../tela-rotina.js"></script>
+
+</body>
+</html>
